@@ -430,6 +430,7 @@ Study in whatever way works for you. If you are not getting anything out of a le
 - GitHub Student Developer Pack: a large bundle of paid tools for free with a student email, including coding tools, cloud credits, and domains
 - hackathons with cash prizes: build projects, sometimes get paid, and meet other students, and they look good on a resume
 - research with professors: email three to five professors whose work interests you, keep it short, and attach your resume, since summer spots fill fast and research can lead to publications and technical depth
+- [internradar.eu](https://internradar.eu): tech internships and graduate roles in Europe, with each company's hiring process and its rule on applying again after a rejection, checked every night
 
 ## contributing
 
