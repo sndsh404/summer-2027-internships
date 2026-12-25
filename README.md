@@ -43,6 +43,10 @@ I'm US-based, so for now this list is US only and built for me. If it ever gets 
 
 | Company | Role | Location | Apply | Added |
 | --- | --- | --- | --- | --- |
+| Element Biosciences | Embedded System Intern (Summer 2027) | San Diego, CA | [apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004) | 2026-12-24 |
+| Element Biosciences | Software Development Intern (Summer 2027) | San Diego, CA | [apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004) | 2026-12-24 |
+| Element Biosciences | Software Automation Test Intern (Summer 2027) | San Diego, CA | [apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293645004) | 2026-12-24 |
+| Element Biosciences | AI Intern (Summer 2027) | San Diego, CA | [apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004) | 2026-12-24 |
 | Susquehanna | Quantitative Systematic Trading Intern (PhD, Summer 2027) | New York, NY | [apply](https://careers.sig.com/jobs/10822) | 2026-07-21 |
 | Susquehanna | Quantitative Systematic Trading Intern (Master's, Summer 2027) | New York, NY | [apply](https://careers.sig.com/jobs/10823) | 2026-07-21 |
 | Google | Software Engineering Intern, BS (Summer 2027) | Mountain View, CA (multiple US) | [apply](https://www.google.com/about/careers/applications/jobs/results/85564713261245126-software-engineering-intern/) | 2026-07-20 |
